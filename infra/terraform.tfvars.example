@@ -1,0 +1,5 @@
+# Valori di esempio. Per cambiarli, copiare questo file in terraform.tfvars
+# (ignorato da Git). Senza terraform.tfvars valgono i default di variables.tf.
+project_name       = "purplelab"
+location           = "germanywestcentral"
+log_daily_quota_gb = 0.15
